@@ -83,8 +83,8 @@ export default function App() {
     <div className="min-h-screen bg-brand-bg text-brand-text antialiased">
       <main className="container mx-auto px-4 py-8">
         <header className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-cyan-400">
-            Machine Learning Model Tester
+          <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-cyan-400">
+            <i>"Finding Relations in Randomness"</i>
           </h1>
           <p className="mt-2 text-lg text-brand-text-light">Upload, Train, Predict, and Visualize—Seamlessly.</p>
         </header>

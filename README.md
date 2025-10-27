@@ -1,10 +1,11 @@
-# Interactive Machine Learning Studio
+# Apophenia Engine 
+### *Finding Relations in Randomness*
 
-This is a full-stack web application that allows users to upload a CSV dataset, interactively select features and a target, choose a machine learning model and its hyperparameters, train it, and view the results including metrics, plots, and a live prediction form.
+This is a full-stack web app that allows users to upload a CSV dataset, interactively select features and a target, choose a machine learning model and its hyperparameters, train it, and view the results including metrics, plots, and a live prediction form.
 
 **Tech Stack:**
-- **Backend:** FastAPI, scikit-learn, pandas
-- **Frontend:** React, Vite, Tailwind CSS (via CDN), Framer Motion, Plotly.js
+- **Backend:** FastAPI, scikit-learn, pandas, XGBoost, LightGBM
+- **Frontend:** React, Vite, Tailwind CSS, Framer Motion, Plotly.js
 
 ## Features
 
